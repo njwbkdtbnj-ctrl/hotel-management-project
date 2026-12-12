@@ -14,14 +14,14 @@ class Guest:
         print("Email:", self.email)
 
 
-# Extra method: updates a guest's phone number in memory.
-# Not connected to the menu yet (it does not change guests.csv).
+    # Extra method: updates a guest's phone number in memory.
+    # Not connected to the menu yet (it does not change guests.csv).
     def update_phone(self, new_phone):
         self.phone = new_phone
 
 
-# Extra method: updates a guest's email in memory.
-# Not connected to the menu yet (it does not change guests.csv).
+    # Extra method: updates a guest's email in memory.
+    # Not connected to the menu yet (it does not change guests.csv).
     def update_email(self, new_email):
         self.email = new_email
 
